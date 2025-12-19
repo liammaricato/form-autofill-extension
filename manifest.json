@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "version": "1.0",
+  "name": "NoPingAutofill",
+  "content_scripts": [
+    {
+      "matches": ["https://*.noping.com/*", "https://noping.com/*"],
+      "css": ["style.css"],
+      "js": ["main.js"]
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["arrow.svg"],
+      "matches": ["https://*.noping.com/*", "https://noping.com/*"]
+    }
+  ]
+}

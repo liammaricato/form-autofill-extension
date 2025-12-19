@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#autofill-bubble {
+  position: fixed;
+  bottom: 85px;
+  right: 15px;
+  width: 35px;
+  background-color: rgba(128, 128, 128, 0.5);
+  border-radius: 50px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.bubble-btn {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#autofill-bubble-icon {
+  background-color: #aef55c;
+}
+
+#autofill-bubble-icon:hover {
+  background-color: darkgreen;
+}
+
+#autofill-bubble-expand-btn {
+  background-color: gray;
+}
+
+#autofill-bubble-expand-btn:hover {
+  background-color: rgb(68, 68, 68);
+}
+
+.arrow-icon {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+#autofill-bubble.open .arrow-icon {
+  transform: scaleY(-1);
+}
+
+#autofill-bubble.open {
+  height: auto;
+  width: 250px;
+  border-radius: 10px;
+}
+
+#autofill-bubble.open #autofill-bubble-icon, #autofill-bubble.open #autofill-bubble-expand-btn {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#autofill-bubble-content {
+  width: 100%;
+  display: none;
+  margin: 5px 0;
+  flex-direction: column;
+  gap: 10px;
+  background-color: rgba(0, 0, 0, 0.1);
+  color: white;
+  font-size: 12px;
+}
+
+#autofill-bubble.open #autofill-bubble-content {
+  display: flex;
+}
+
+.autofill-bubble-content-row {
+  display: flex;
+  flex-direction: column;
+}
+
+#autofill-bubble-content p {
+  color: gray;
+  font-size: 10px;
+}
